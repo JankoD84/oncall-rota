@@ -1,6 +1,8 @@
 # oncall-rota
 
-**A fair on-call rotation from one YAML file** — PTO respected, public holidays weighted, swaps recorded, iCal for everyone's calendar. Made for teams that run on-call from a spreadsheet and keep getting it wrong.
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor%20on%20GitHub-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/JankoD84)
+
+**A fair on-call rotation generator and CLI, driven by one YAML file** — PTO respected, public holidays weighted, swaps recorded, iCal for everyone's calendar. Made for teams that run on-call from a spreadsheet and keep getting it wrong.
 
 ```bash
 python3 oncall_rota.py generate rota.yml --weeks 26 --holidays-country CZ
@@ -20,6 +22,25 @@ Use `now --format json` from a bot or a cron job to update a Slack channel topic
 ## In chat
 
 **teambot** reads this same file (`[oncall] rota = "rota.yml"`): `oncall` shows who is on call now and next, `oncall swap 2026-12-24 Bob` records a swap that later weeks rebalance around, and the Monday handoff message is posted automatically.
+
+## Support this project
+
+If this project saves you time or helps improve your engineering workflows, consider supporting its continued development.
+
+Your sponsorship helps fund:
+
+- Open-source project maintenance and improvements.
+- Documentation, testing, and reliability.
+- Development infrastructure and equipment.
+- New features and independent technical research.
+
+Both monthly and one-time sponsorships are available.
+
+[Become a GitHub Sponsor](https://github.com/sponsors/JankoD84) · [Learn more about my sponsorship campaign](https://janduris.vercel.app/sponsors)
+
+Financial sponsorship is entirely optional. Bug reports, feedback, contributions, and sharing the project are also valuable ways to support this work.
+
+Thank you for supporting independent open-source development.
 
 ## About
 
